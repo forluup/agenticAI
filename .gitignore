@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Node/Electron
+electron-app/node_modules/
+electron-app/.DS_Store
+
